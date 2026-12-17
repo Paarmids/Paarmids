@@ -9,6 +9,7 @@ My inspiration for projects is hitting a repetitive step in my work and  buildin
 
 
 🔧 What you'll find here: AI experiments, automation scripts and workflow tools
+
 📫 Let's connect: www.linkedin.com/in/parmidaafshari
 
 
